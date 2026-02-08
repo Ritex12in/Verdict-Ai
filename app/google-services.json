@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "837413056549",
+    "project_id": "verdict-ai-7ae26",
+    "storage_bucket": "verdict-ai-7ae26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:837413056549:android:d8ec28c07d8bced1f38fcc",
+        "android_client_info": {
+          "package_name": "com.ritesh.verdictai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8KWbIfN4ITqVHnbEgQLkCSlJD_a0Bvr4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
